@@ -106,6 +106,8 @@ Our last step is to setup VSCode for the project.
 3. Now plug in the ESP (If the ESP is connected to a bot, refer to the notice below).
 4. Press the Plug button again after a few seconds, and click the new COM port that shows up in the dropdown.
 5. Now you can click the right arrow icon on at the bottom of VSCode. Hovering over it will show the label `PlatformIO: Upload`.
+> [!WARNING]
+> If the ESP is connected to a bot, do not plug it into your computer unprotected! This is because the ESP is being powered by the batteries, and power can flow through the ESP back into your computer. To prevent this, you must use a special data-only cable (This is the yellow cable in the ChessBots cabinet). Make sure the switch is set to BLACK! Red is DANGER.
 
 ## Monitoring The ESP Serial Output (Logging)
 1. To monitor the serial port, you will need the Serial Monitor extension if you don't already have it.
@@ -115,3 +117,5 @@ Our last step is to setup VSCode for the project.
 5. Select the correct COM port, then click `Start Monitoring`.
 6. After a few seconds, you should start seeing a message being printed that says the ESP failed to connect to the server. This is because you don't have the server setup.
 7. If you haven't set up the ChessBots Server, and you want to, follow this [ChessBots Server Setup Guide](https://github.com/Comet-Robotics/chessbots-server/wiki/Server-Setup).
+> [!NOTE]  
+> You can also just use a server running on someone else's computer. Make sure their IP is set in `env.h` instead of yours.
