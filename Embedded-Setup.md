@@ -87,8 +87,8 @@ Our last step is to setup VSCode for the project.
 > [!IMPORTANT]
 > If VSCode doesn't automatically install the PlatformIO IDE extension, then manually install it via the `Extensions` tab on the left in VSCode
 5. After PlatformIO is installed, it will start configuring the project. If it doesn't, restart VSCode and re-open the project.
-> [!NOTE]  
-> If PlatformIO still refuses to configure the project, you will have to click it's icon. It's on the left and should be one of the bottom most icons. It looks like an alien head. Click it and wait for the project to be completely configured.
+> [!IMPORTANT]  
+> If PlatformIO still refuses to configure the project, you will have to click its icon. It's on the left, and should be one of the bottom most icons. It looks like an alien head. Click it and wait for the project to be completely configured.
 6. This will take a while! Like, quite a while. Buckle down and wait.
 7. After everything finishes setting up with PlatformIO, you may have to completely close VSCode and re-open the project
 8. VSCode is now ready to use!
@@ -108,10 +108,10 @@ Our last step is to setup VSCode for the project.
 2. Read through and memorize what COM ports show up in the dropdown near the top.
 3. Now plug in the ESP (If the ESP is connected to a bot, refer to the notice below).
 4. Press the Plug button again after a few seconds, and click the new COM port that shows up in the dropdown.
-> [!NOTE]  
+> [!IMPORTANT]  
 > If the COM port refuses to show up, you may have to put the ESP into Download Mode. There are two buttons on the ESP, RST (Reset) and 0. Hold down `0` and press `RST`. You can now let go of `0`. After a short while, the COM port should now show up.
 5. Now you can click the right arrow icon on at the bottom of VSCode. Hovering over it will show the label `PlatformIO: Upload`.
-> [!NOTE]  
+> [!IMPORTANT]  
 > If you had to put the ESP into Download Mode, you must now short press `RST` to run the program after uploading.  
  
 > [!WARNING]
