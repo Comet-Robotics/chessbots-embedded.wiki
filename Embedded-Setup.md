@@ -80,10 +80,22 @@ Now, we need to pull the latest version of the ChessBots Embedded code to our co
 
 ### Setting up VSCode
 Our last step is to setup VSCode for the project.
-
 1. Open VSCode
 2. Select "Open Folder" and choose the chessbots-embedded folder located in "dev"
 3. VSCode will prompt you to install the recommended extensions, click yes.
-4. This will take a while!
-5. After everything finishes setting up with PlatformIO, restart VSCode.
-6. VSCode is now ready to use!
+4. This should start installing the PlatformIO IDE extension
+> [!IMPORTANT]
+> If VSCode doesn't automatically install the PlatformIO IDE extension, then manually install it via the `Extensions` tab on the left in VSCode
+5. After PlatformIO is installed, it will start configuring the project. If it doesn't, restart VSCode and re-open the project.
+6. After everything finishes setting up with PlatformIO, completely close VSCode and re-open the project
+7. VSCode is now ready to use!
+
+## Building The Project
+1. In the root of the project files, there should be a file called `env.h.schema`. Duplicate this file and rename it `env.h`.
+2. In this `env.h` file, you have to fill in some information. The WiFi SSID and Password will be provided to you by the Project Manager.
+3. Connect to the network with your computer after filling in the details (The WiFi name is the SSID).
+4. Now get your local IP Address. On Windows, this can be done by typing `ipconfig` in a command prompt, and copying the IPv4 Address from the `Wireless LAN adapter Wi-Fi:` section
+> [!NOTE]  
+> If you have your own 2.4GHz network, you may provide your own details and connect to that network instead
+5. After filling in your ip address, you are ready to build the repo.
+6. You can do this by clicking the checkmark icon at the bottom of VSCode. Hovering over it will show the label `PlatformIO: Build`.
