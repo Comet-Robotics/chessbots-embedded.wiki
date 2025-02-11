@@ -109,7 +109,7 @@ Our last step is to setup VSCode for the project.
 > If the COM port refuses to show up, you may have to put the ESP into Download Mode. There are two buttons on the ESP, RST (Reset) and 0. Hold down `0` and press `RST`. You can now let go of `0`. After a short while, the COM port should now show up.
 5. Now you can click the right arrow icon on at the bottom of VSCode. Hovering over it will show the label `PlatformIO: Upload`.
 > [!NOTE]  
-> If you had to put the ESP into Download Mode, you must now short press `RST` to run the program after uploading.
+> If you had to put the ESP into Download Mode, you must now short press `RST` to run the program after uploading.  
 > [!WARNING]
 > If the ESP is connected to a bot, do not plug it into your computer unprotected! This is because the ESP is being powered by the batteries, and power can flow through the ESP back into your computer. To prevent this, you must use a special data-only cable (This is the yellow cable in the ChessBots cabinet). Make sure the switch is set to BLACK! Red is DANGER.
 
