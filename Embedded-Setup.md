@@ -87,8 +87,11 @@ Our last step is to setup VSCode for the project.
 > [!IMPORTANT]
 > If VSCode doesn't automatically install the PlatformIO IDE extension, then manually install it via the `Extensions` tab on the left in VSCode
 5. After PlatformIO is installed, it will start configuring the project. If it doesn't, restart VSCode and re-open the project.
-6. After everything finishes setting up with PlatformIO, completely close VSCode and re-open the project
-7. VSCode is now ready to use!
+> [!NOTE]  
+> If PlatformIO still refuses to configure the project, you will have to click it's icon. It's on the left and should be one of the bottom most icons. It looks like an alien head. Click it and wait for the project to be completely configured.
+6. This will take a while! Like, quite a while. Buckle down and wait.
+7. After everything finishes setting up with PlatformIO, you may have to completely close VSCode and re-open the project
+8. VSCode is now ready to use!
 
 ## Building The Project
 1. In the root of the project files, there should be a file called `env.h.schema`. Duplicate this file and rename it `env.h`.
