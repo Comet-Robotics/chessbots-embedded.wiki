@@ -99,3 +99,13 @@ Our last step is to setup VSCode for the project.
 > If you have your own 2.4GHz network, you may provide your own details and connect to that network instead
 5. After filling in your ip address, you are ready to build the repo.
 6. You can do this by clicking the checkmark icon at the bottom of VSCode. Hovering over it will show the label `PlatformIO: Build`.
+
+## Flashing The ESP
+1. First, check what COM ports are showing on your computer. You can do this through VSCode by clicking the Plug icon at the bottom of VSCode with the word `Auto` next to it. Hovering over it will show the label `Set upload/monitor/test port`.
+2. Read through and memorize what COM ports show up in the dropdown near the top.
+3. Now plug in the ESP (If the ESP is connected to a bot, refer to the notice below).
+4. Press the Plug button again after a few seconds, and click the new COM port that shows up in the dropdown.
+5. Now you can click the right arrow icon on at the bottom of VSCode. Hovering over it will show the label `PlatformIO: Upload`.
+
+## Monitoring The ESP Serial Output (Logging)
+1. To monitor the serial port, you will need the Serial Monitor extension if you don't already have it.
