@@ -109,3 +109,9 @@ Our last step is to setup VSCode for the project.
 
 ## Monitoring The ESP Serial Output (Logging)
 1. To monitor the serial port, you will need the Serial Monitor extension if you don't already have it.
+2. After it's installed, you can use it by opening a VSCode terminal. You can go about this in two ways.
+3. Either go to the View button at the top of VSCode, then navigate View->Terminal. You can also press `Ctrl+Shift+~` to open a new terminal.
+4. After opening a terminal, go to the terminal window at the bottom and click the `Serial Monitor` Tab.
+5. Select the correct COM port, then click `Start Monitoring`.
+6. After a few seconds, you should start seeing a message being printed that says the ESP failed to connect to the server. This is because you don't have the server setup.
+7. If you haven't set up the ChessBots Server, and you want to, follow this [ChessBots Server Setup Guide](https://github.com/Comet-Robotics/chessbots-server/wiki/Server-Setup).
