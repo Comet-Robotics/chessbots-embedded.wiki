@@ -15,5 +15,5 @@ Stuff is just kind of tossed in here in a semi sorted manner. If you come across
 ### Networking Concepts
 
 ### ESP32
-[ESP-32 Arduin](https://docs.espressif.com/projects/arduino-esp32/en/latest/getting_started.html)
+[ESP-32 Arduino intro](https://docs.espressif.com/projects/arduino-esp32/en/latest/getting_started.html)
 ### C++
