@@ -9,6 +9,6 @@ By clicking on the tab, it should pull you up to the GitHub Request page filled 
 
 For example, if you were working with Issue #3, pull up the branch for Issue #3. Review the page and verify whether those changes are correct.  
 
-When you finalized the changes on that pull request, click on Create Pull Request. Dylan, the project manager will review the pull request and verify the files and pull your request into the project.  
+When you finalized the changes on that pull request, click on Create Pull Request. Dylan, the project manager will review the pull request and verify the files and if everything is done right, he will pull your request into the Repo.  
 
 Happy Coding! 🤖 
