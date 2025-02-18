@@ -16,4 +16,6 @@ Stuff is just kind of tossed in here in a semi sorted manner. If you come across
 
 ### ESP32
 [ESP-32 Arduino intro](https://docs.espressif.com/projects/arduino-esp32/en/latest/getting_started.html)
+
 ### C++
+[C++ Tutorial by Bro Code] (https://www.youtube.com/watch?v=-TkoO8Z07hI/)
