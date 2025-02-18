@@ -3,6 +3,7 @@ Pull requests are requests to merge changes you have made to the codebase into t
 
 # How to make a pull request
 On the top of the GitHub Repo, look for a tab called Pull Requests. 
+![image](https://github.com/user-attachments/assets/403d34a5-179e-43f7-a188-a88466da4fd5)
 
 By clicking on the tab, it should pull you up to the GitHub Request page filled with Open and Closed request files. In order to make a new pull request, click on the Green button that says New Pull Request. This will initially pull up all the branches applied to that Repo. Now, select the branch you were working with.  
 
