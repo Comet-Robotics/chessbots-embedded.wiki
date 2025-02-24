@@ -33,4 +33,8 @@ After you have found an issue to work on, it's time to claim it! There are only 
 1. Make sure you have fully read through the description and implementation steps! These are an important guide to completing the issue.
 2. Notify the Project Manager of you selection. You do not have to wait for their confirmation to claim the issue, this notification is mostly just to help them keep track of things
 3. Assign yourself to the issue. You can do this by going to the Assignees section on the right and clicking `Assign yourself`
-4. Create a branch for the issue. You will be writing and committing all of your code within this branch. You can do this by going to the Development section on
+4. Create a branch for the issue. You will be writing and committing all of your code within this branch. You can do this by going to the Development section on the right (it will be towards the bottom of the column), and clicking `Create a branch`. You can leave the branch name as the default, and press the green `Create branch` button.  
+
+You now have an issue! Make sure to attend the ChessBots meetings. It really helps to have people there when you have a question.
+
+# Submitting An Issue
