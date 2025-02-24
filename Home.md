@@ -19,3 +19,9 @@ A  prototype PCB has been made for the ChessBots that allow them to work easily 
 
 ## Resource Library
 In addition, we also have helpful information for concepts used in the project in our [Resource Library](Resource-Library)
+
+# Contributing
+If you want to contribute to this repo, there are a few requirements.
+1. You have to pay Comet Robotics member dues
+2. You need to attend a ChessBots meeting or meet with the Project Manager to confirm your joining of ChessBots
+3. Follow the instructions for claiming an Issue [Here](Task-Tracking-via-Issues)
