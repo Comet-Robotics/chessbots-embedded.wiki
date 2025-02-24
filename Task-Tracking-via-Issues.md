@@ -37,4 +37,31 @@ After you have found an issue to work on, it's time to claim it! There are only 
 
 You now have an issue! Make sure to attend the ChessBots meetings. It really helps to have people there when you have a question.
 
+# Working On An Issue
+## Selecting Your Branch On VSCode
+You've created a branch through GitHub, but now you have to make sure to select it in VSCode. Go down to the bottom right when you have the repo open in VSCode. You should see a button that says `main`. After clicking it, there should be dropdown near the top middle. Select the branch name that you just created.
+
+## Committing Changes
+After selecting your branch, your are free to make any changes needed to complete your issue. Make sure to save any files you make changes in (Ctrl+s). To commit changes, Go to the left bar in VSCode. Go to the third button down (Should show 3 circles connected by lines. When hovering, the label will say `Source Control`). After going to this Source Control tab, enter a commit message into the `message` text box. This message should explain what changes you made. Under your changes, hover over a file and press the `+` button to stage a change. When you press `Commit`, it will save all of the staged changes to the branch. You can now click the `Sync Changes` button to push those changes to GitHub.
+
+It's best practice to commit often after every small change. This allows reverting to those previous states if something goes wrong. It also shows a timeline of progress, as well as allowing others to take a look at your changes.
+
 # Submitting An Issue
+
+## Confirm Completion Of Implementation Steps
+Before submitting an issue, make sure to review the Implementation Steps. Confirm that you have completed and committed all of them, and the issue is fully complete.
+
+## Submission Via Pull Request
+Pull requests are requests to merge changes you have made to the codebase into the main branch. By making a pull request, you are assuming that the code you have made has as few bugs as possible and can be reliably merged into the main branch of the codebase. When you make a pull request, your code will be reviewed by the Project Manager or another trusted senior member for errors. After reviewing, the members may send feedback on your code for you to work on. After some back and forth, your code will eventually be approved and finally merged into main for everyone to see. 
+
+### How to make a pull request
+On the top of the GitHub Repo, look for a tab called Pull Requests. 
+![image](https://github.com/user-attachments/assets/403d34a5-179e-43f7-a188-a88466da4fd5)
+
+By clicking on the tab, it should pull you up to the GitHub Request page filled with Open and Closed request files. In order to make a new pull request, click on the Green button that says `New Pull Request`. This will initially pull up all the branches applied to that Repo. Now, select the branch you were working with.  
+
+For example, if you were working with Issue #3, pull up the branch for Issue #3. Review the page and verify whether those changes are correct.  
+
+When you finalized the changes on that pull request, click on `Create Pull Request`. The Project Manager will review the pull request and verify the files and if everything is done right, they will pull your request into the Repo.  
+
+Happy Coding! 🤖 
